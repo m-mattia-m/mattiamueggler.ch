@@ -53,6 +53,14 @@
         <div class="flex justify-center items-center">
           <div
               class="bg-dark text-white w-32 h-32 flex items-center justify-center border rounded-lg transform transition ease-in duration-300 hover:scale-125">
+            <NuxtLink :external="true" to="https://linkshelf.cloud/" target="_blank" @click="useTrackEvent('linkshelf')" aria-label="Linkshelf">
+              <img src="/public/icons/linkshelf.svg" class="h-14 w-14" alt="Linkshelf">
+            </NuxtLink>
+          </div>
+        </div>
+        <div class="flex justify-center items-center">
+          <div
+              class="bg-dark text-white w-32 h-32 flex items-center justify-center border rounded-lg transform transition ease-in duration-300 hover:scale-125">
             <NuxtLink external target="_blank" to="https://mattiamueggler.notion.site" @click="useTrackEvent('notion')" aria-label="Notion">
               <img src="/public/icons/notion.svg" class="h-14 w-14" alt="Notion">
             </NuxtLink>
